@@ -29,7 +29,7 @@ Built-in reference profile:
 
 ## Requirements
 
-- Node.js 20+
+- Node.js 22.24.0+
 - macOS (local playback uses `afplay`; audio generation works on Linux and Windows but local playback does not)
 - A Gemini API key for `provider: "gemini"`
 - `uv` and a local Irodori-TTS checkout for `provider: "irodori"`
