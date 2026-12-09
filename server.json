@@ -3,7 +3,7 @@
   "name": "io.github.mimo-3/speak-mcp",
   "title": "Speak MCP",
   "description": "MCP server for text-to-speech generation with Gemini TTS",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "license": "MIT",
   "repository": "https://github.com/mimo-3/speak-mcp"
 }
