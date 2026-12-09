@@ -1,6 +1,6 @@
 {
   "name": "speak-mcp",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "MCP server for text-to-speech generation with Gemini TTS",
   "keywords": [
     "mcp",
@@ -51,7 +51,7 @@
     "typescript": "^5.4.0"
   },
   "engines": {
-    "node": ">=20.0.0"
+    "node": ">=22.24.0"
   },
   "os": [
     "darwin"
